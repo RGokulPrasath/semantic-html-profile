@@ -1,0 +1,136 @@
+/* ===============================
+   GLOBAL RESET & BASE STYLES
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+/* ===============================
+   HEADER & NAVIGATION
+================================ */
+header {
+    background-color: #1f2937;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+nav ul {
+    list-style: none;
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ===============================
+   MAIN CONTENT
+================================ */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* ===============================
+   SECTIONS
+================================ */
+section {
+    background-color: #ffffff;
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+section h2 {
+    color: #1f2937;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 5px;
+}
+
+/* ===============================
+   ABOUT SECTION
+================================ */
+#about img {
+    display: block;
+    margin: 10px 0;
+    border-radius: 50%;
+}
+
+/* ===============================
+   ARTICLES (PROJECTS / EDUCATION)
+================================ */
+article {
+    margin-bottom: 15px;
+}
+
+article h3 {
+    color: #111827;
+    margin-bottom: 5px;
+}
+
+/* ===============================
+   SKILLS LIST
+================================ */
+#skills ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+#skills li {
+    margin-bottom: 5px;
+}
+
+/* ===============================
+   CONTACT LINKS
+================================ */
+#contact a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+footer {
+    background-color: #1f2937;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 0.9rem;
+}
